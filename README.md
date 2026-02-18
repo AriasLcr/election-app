@@ -2,7 +2,7 @@
 
 # Election App
 
-A full-stack web application for managing and conducting elections. Built with a modern tech stack featuring React + Vite for the frontend and a backend API.
+A full-stack web application for managing and conducting elections. Built with a modern tech stack featuring React + Vite for the frontend and a Node.js/Express.js backend API.
 
 ## 📖 About
 
@@ -25,13 +25,8 @@ This election application provides a comprehensive platform for creating, managi
 - JavaScript - Primary programming language
 
 **Backend:**
-- Node.js & Express
-- RESTful API architecture
-- Database for persistent storage
-
-## 🚀 Getting Started
-
-Follow these instructions to get a copy of the project running on your local machine for development and testing purposes.
+- Node.js & Express RESTful API architecture
+- PostgreSQL database for persistent storage
 
 ### Prerequisites
 
